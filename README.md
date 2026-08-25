@@ -1,3 +1,5 @@
+
+
 # Z-BLOG
 
 > 本项目供学习交流使用，有问题欢迎联系 zamyang@qq.com
@@ -47,6 +49,7 @@ pnpm run dev
 - Vue3
 - Nuxt
 - TailwindCSS
+- LESS
 
 项目中的 Tailwind 主要用于处理不需要语义化的标签，如 `h1`、`span`、`p` 等。
 
